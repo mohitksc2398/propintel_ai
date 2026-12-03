@@ -1,0 +1,14 @@
+propintel_ai/
+│
+├── ai_engine/
+├── uploads/
+├── extracted_text/
+├── vector_store/
+│
+├── frontend/
+│   └── index.html
+│
+├── main.py
+├── database.py
+├── models.py
+└── ...
