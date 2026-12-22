@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+SQLAlchemy
+
+PyMuPDF
+pytesseract
+Pillow
+
+numpy
+sentence-transformers
+faiss-cpu
+
+ollama
